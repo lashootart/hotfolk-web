@@ -59,7 +59,7 @@
   }
 
   // forms: Web3Forms if a key is set, otherwise open the e-mail app
-  d.querySelectorAll('form.form').forEach(function(f){
+  d.querySelectorAll('form.form:not(.vform)').forEach(function(f){
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var key=f.getAttribute('data-key')||'', to=f.getAttribute('data-to');

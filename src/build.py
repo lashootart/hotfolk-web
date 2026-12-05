@@ -172,7 +172,7 @@ def footer(lang, page, path):
 </html>
 """ % dict(home=href(path, SLUG[lang]["home"]), logo=asset(path, "img/logo.png"), about=f["about"], ig=IG, fb=FB, iic=ICON["ig"], fic=ICON["fb"],
            navh=f["nav"], nav=nav, shoph=f["shop"], shop=shop, ch=f["contact"], mi=MAIL_INFO, mb=MAIL_B2B, ph=PHONE_HREF, pht=PHONE,
-           pat=PATREON, pic=ICON["pat"], lbx=LB[lang][0], lbp=LB[lang][1], lbn=LB[lang][2], nsp=NOSCRIPT[lang], eshop=ESHOP, terms=f["terms"], priv=f["privacy"], adult=f["adult"], gh=g["h"], gp=g["p"], gy=g["yes"], gn=g["no"], js=asset(path, "app.js?v=4"))
+           pat=PATREON, pic=ICON["pat"], lbx=LB[lang][0], lbp=LB[lang][1], lbn=LB[lang][2], nsp=NOSCRIPT[lang], eshop=ESHOP, terms=f["terms"], priv=f["privacy"], adult=f["adult"], gh=g["h"], gp=g["p"], gy=g["yes"], gn=g["no"], js=asset(path, "app.js?v=5"))
 
 
 def cal_rows(lang, path, group):
