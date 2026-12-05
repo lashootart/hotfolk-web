@@ -1,12 +1,14 @@
 /**
  * HOTFOLK® – Fotka mesiaca – hlasovanie (Google Apps Script)
- * Vlož do Google Tabuľky: Rozšírenia → Apps Script, ulož a nasaď ako webovú aplikáciu
- * (Spustiť ako: Ja, Prístup: Ktokoľvek). URL nasadenia vlož do content.py → VOTE_API.
+ * Samostatný projekt na script.google.com, zapisuje do tabuľky podľa SHEET_ID.
+ * Nasadené ako webová aplikácia (Spustiť ako: Ja, Prístup: Ktokoľvek).
+ * URL nasadenia je v content.py → VOTE_API.
  */
+const SHEET_ID = '19msTgYRuZwWCxfvQjNuAZM6w8yjto8yy8Ygepig-9Mg';  // tabuľka „HOTFOLK hlasovanie“
 const SHEET = 'Hlasy';
 
 function sheet_(name, header) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sh = ss.getSheetByName(name);
   if (!sh) { sh = ss.insertSheet(name); sh.appendRow(header); sh.setFrozenRows(1); }
   return sh;
@@ -57,7 +59,7 @@ function doPost(e) {
 // Žrebovanie: v editore Apps Script vyber funkciu vyzrebuj a klikni Spustiť.
 // Výsledok nájdeš v Zobraziť → Záznamy (Logs). Kolo uprav podľa potreby.
 function vyzrebuj() {
-  const round = '2026-11';
+  const round = '2026-12';
   const rows = sheet_(SHEET, []).getDataRange().getValues().slice(1).filter(function (r) { return String(r[1]) === round; });
   if (!rows.length) { Logger.log('Žiadne hlasy v kole ' + round); return; }
   const w = rows[Math.floor(Math.random() * rows.length)];

@@ -815,13 +815,13 @@ for _l in LANGS:
 
 # ───────── Fotka mesiaca – hlasovanie ─────────
 # Po nasadení Apps Scriptu sem vlož URL webovej aplikácie (končí na /exec)
-VOTE_API = "VLOZ_URL_APPS_SCRIPTU"
+VOTE_API = "https://script.google.com/macros/s/AKfycbwHbrkdPXTMdL6RiCkfxgPCcUp1BYoEFZm9HKjrIwkqgj_TvtvD33NpMwFvT52tuv5R/exec"
 VOTE = {
-    "round": "2026-11",                    # kľúč kola – pri novom kole zmeň (napr. 2026-12)
-    "end": "2026-11-30T23:59:59+01:00",    # koniec hlasovania
-    "draw_by": {"sk": "3. 12. 2026", "cz": "3. 12. 2026", "de": "03.12.2026", "en": "3 December 2026"},
-    "end_txt": {"sk": "30. 11. 2026 o 23:59", "cz": "30. 11. 2026 ve 23:59", "de": "30.11.2026, 23:59 Uhr", "en": "30 November 2026, 23:59 CET"},
-    "month": {"sk": "novembra", "cz": "listopadu", "de": "November", "en": "November"},
+    "round": "2026-12",                    # kľúč kola – pri novom kole zmeň (napr. 2027-01)
+    "end": "2026-12-20T23:59:59+01:00",    # koniec hlasovania
+    "draw_by": {"sk": "21. 12. 2026", "cz": "21. 12. 2026", "de": "21.12.2026", "en": "21 December 2026"},
+    "end_txt": {"sk": "20. 12. 2026 o 23:59", "cz": "20. 12. 2026 ve 23:59", "de": "20.12.2026, 23:59 Uhr", "en": "20 December 2026, 23:59 CET"},
+    "month": {"sk": "decembra", "cz": "prosince", "de": "Dezember", "en": "December"},
     "models": [                            # fotky: assets/img/vote-1.jpg … vote-3.jpg
         {"id": "1", "name": {"sk": "Ryšavka pri breze", "cz": "Zrzka u břízy", "de": "Rothaarige an der Birke", "en": "Redhead by the birch"}, "img": "vote-1"},
         {"id": "2", "name": {"sk": "Jesenný vánok", "cz": "Podzimní vánek", "de": "Herbstbrise", "en": "Autumn breeze"}, "img": "vote-2"},
