@@ -815,7 +815,10 @@ for _l in LANGS:
 
 # ───────── Fotka mesiaca – hlasovanie ─────────
 # Po nasadení Apps Scriptu sem vlož URL webovej aplikácie (končí na /exec)
-VOTE_API = "https://script.google.com/macros/s/AKfycbwHbrkdPXTMdL6RiCkfxgPCcUp1BYoEFZm9HKjrIwkqgj_TvtvD33NpMwFvT52tuv5R/exec"
+# Nasadená webová aplikácia (Apps Script, projekt „HOTFOLK hlasovanie"):
+# https://script.google.com/macros/s/AKfycbwHbrkdPXTMdL6RiCkfxgPCcUp1BYoEFZm9HKjrIwkqgj_TvtvD33NpMwFvT52tuv5R/exec
+# Kým je tu placeholder, stránka ukazuje „Hlasovanie spúšťame už čoskoro".
+VOTE_API = "VLOZ_URL_APPS_SCRIPTU"
 VOTE = {
     "round": "2026-12",                    # kľúč kola – pri novom kole zmeň (napr. 2027-01)
     "end": "2026-12-20T23:59:59+01:00",    # koniec hlasovania
