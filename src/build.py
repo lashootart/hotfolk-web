@@ -121,7 +121,7 @@ def head(lang, page, path):
 </head>
 """ % dict(hl=HTML_LANG[lang], title=e(t["title"][page]), desc=e(t["desc"][page]), canon=DOMAIN + "/" + SLUG[lang][page],
            alts=alts, dom=DOMAIN, loc=OG_LOCALE[lang], fav=asset(path, "img/favicon-32.png"), ati=asset(path, "img/apple-touch-icon.png"),
-           css=asset(path, "style.css?v=11"), detect=detect, ld=ld)
+           css=asset(path, "style.css?v=12"), detect=detect, ld=ld)
 
 
 def langs_html(lang, page, path, cls=""):
@@ -132,7 +132,7 @@ def langs_html(lang, page, path, cls=""):
 
 def header(lang, page, path):
     t = T[lang]
-    links = "".join('<a href="%s" class="%s%s"%s>%s</a>' % (href(path, SLUG[lang][p]), "on " if p == page else "", "hotlink" if p == "uncensored" else "", ' aria-current="page"' if p == page else "", t["nav"][p])
+    links = "".join('<a href="%s" class="%s%s"%s>%s</a>' % (href(path, SLUG[lang][p]), "on " if p == page else "", "hotlink" if p == "uncensored" else ("votelink" if p == "vote" else ""), ' aria-current="page"' if p == page else "", t["nav"][p])
                     for p in ["vote", "gallery", "uncensored", "business", "about", "contact"])
     return """<body>
 <header class="hdr"><div class="wrap">
