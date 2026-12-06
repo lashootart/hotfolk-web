@@ -121,7 +121,7 @@ def head(lang, page, path):
 </head>
 """ % dict(hl=HTML_LANG[lang], title=e(t["title"][page]), desc=e(t["desc"][page]), canon=DOMAIN + "/" + SLUG[lang][page],
            alts=alts, dom=DOMAIN, loc=OG_LOCALE[lang], fav=asset(path, "img/favicon-32.png"), ati=asset(path, "img/apple-touch-icon.png"),
-           css=asset(path, "style.css?v=12"), detect=detect, ld=ld)
+           css=asset(path, "style.css?v=13"), detect=detect, ld=ld)
 
 
 def langs_html(lang, page, path, cls=""):
